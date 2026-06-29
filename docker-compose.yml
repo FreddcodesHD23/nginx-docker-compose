@@ -1,0 +1,10 @@
+services: 
+  nginx: 
+    image: nginx:latest 
+    container_name: nginx-server 
+
+    ports: 
+      - "8081:80" 
+
+    volumes: 
+      - ./src:/usr/share/nginx/html
